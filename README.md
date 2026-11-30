@@ -1,20 +1,20 @@
 # Motivation
-Most modern tools have spellchecking features but don't come with words for none english languages 
+Most modern tools have spellchecking features but don't come with words for non-English languages
 or the supplied list of words is limited or incomplete.
 
 
 # File types and syntax
-Each list of words is stored in a `.dic` file.
+Each list of words is stored in a `.txt` file.
 The file contains one word on each line followed by a newline `\n` stored in `utf-8` text format.
 
 To have the file well organized keep the lines sorted in alphabetical order ignoring case.
 
 
 # Content
-Every proper variation of a word is accepted including common acronyms. 
+Every proper variation of a word is accepted including common acronyms.
 Abbreviations are allowed as well.
 Names of continents and countries are included among the common words.
-Names of persons, cities etc are not included in the common list of words.
+Names of persons, cities etc. are not included in the common list of words.
 
 
 # Organization
@@ -25,6 +25,6 @@ Names of persons, cities etc are not included in the common list of words.
    + technical
      + IT
      + <field of study>
- 
+
 ```
 
